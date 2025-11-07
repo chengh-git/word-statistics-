@@ -1,5 +1,7 @@
 # word-statistics-
 
+The deri.m is the main code that can run.
+
 A brief introduction about the functions in main code.
 
 EA: Entanglement asymmetry between the given state and psi.
